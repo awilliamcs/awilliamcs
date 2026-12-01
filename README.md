@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Andrew Souza 👋</h1>
 
-<h3 align="center">Tech Lead &amp; Senior Software Engineer · .NET / C# · Software Architecture · Cloud · AI Solutions</h3>
+<h3 align="center">Senior Software Engineer · .NET / C# · Software Architecture · Cloud · AI Solutions</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/andrewwcs"><img src="https://img.shields.io/badge/LinkedIn-andrewwcs-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -12,7 +12,7 @@
 
 ## 🚀 About me
 
-I'm a **Tech Lead and Senior Software Engineer with 15+ years** of experience building scalable, secure **SaaS and enterprise systems on .NET and C#**. I hold a **Master's degree in Artificial Intelligence** focused on corporate applications, and I bring AI into real engineering workflows and products, not just demos.
+I'm a **Senior Software Engineer with 15+ years** of experience building scalable, secure **SaaS and enterprise systems on .NET and C#**. I hold a **Master's degree in Artificial Intelligence** focused on corporate applications, and I bring AI into real engineering workflows and products, not just demos.
 
 - 🏗️ **Architecture & modernization:** designing new platforms and migrating legacy systems (some 15+ years old) without stopping the business.
 - 🤖 **AI in practice:** built AI agent workflows with LLMs and Claude Code that **increased team development capacity by 150%**, and shipped production AI features on **AWS Bedrock**.
