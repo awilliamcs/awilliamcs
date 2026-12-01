@@ -4,8 +4,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/andrewwcs"><img src="https://img.shields.io/badge/LinkedIn-andrewwcs-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/Location-Brazil%20(UTC--3)-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://img.shields.io/badge/Remote%20Full--time-6A1B9A?style=for-the-badge" alt="Open to remote full-time"/>
+  <a href="mailto:awilliam.net@gmail.com"><img src="https://img.shields.io/badge/Email-awilliam.net%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Location-Belo%20Horizonte%2C%20Brazil%20(UTC--3)-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20Full--time-6A1B9A?style=for-the-badge" alt="Open to remote full-time"/>
 </p>
 
 ---
@@ -126,6 +127,7 @@ I'm a **Senior Software Engineer with 15+ years** of experience building scalabl
 
 ---
 
+<!--
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -137,7 +139,9 @@ I'm a **Senior Software Engineer with 15+ years** of experience building scalabl
 </p>
 
 ---
+-->
 
 <p align="center">
+  💬 Open to <b>remote, full-time</b> opportunities as Tech Lead or Senior Software Engineer (.NET / Cloud / AI).<br/>
   Let's connect on <a href="https://www.linkedin.com/in/andrewwcs">LinkedIn</a>.
 </p>
